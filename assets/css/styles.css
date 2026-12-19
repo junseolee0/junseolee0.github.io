@@ -342,6 +342,10 @@ a.venue:hover { opacity: 0.85; text-decoration: none; color: #fff; }
   margin: 0;
 }
 
+.timeline + p {
+  margin-top: 1.2em;
+}
+
 .timeline dt {
   color: var(--muted);
   font-size: 0.95rem;
